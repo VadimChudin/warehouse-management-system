@@ -1,0 +1,66 @@
+# Core Framework
+Django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+django-filter==23.3
+
+# Database
+psycopg2-binary==2.9.9
+redis==5.0.1
+django-redis==5.4.0
+
+# Background Tasks & Queue
+celery==5.3.4
+django-celery-beat==2.5.0
+django-celery-results==2.5.1
+
+# Authentication & Security
+django-allauth==0.57.0
+djangorestframework-simplejwt==5.3.0
+django-oauth-toolkit==2.2.0
+
+# Data Processing & Analytics
+pandas==2.1.4
+numpy==1.24.3
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.17.0
+django-pandas==0.6.6
+
+# API Documentation
+drf-spectacular==0.26.5
+django-rest-swagger==2.2.0
+
+# File Handling
+Pillow==10.1.0
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+
+# Monitoring & Logging
+django-debug-toolbar==4.2.0
+sentry-sdk==1.38.0
+
+# Caching & Performance
+django-cacheops==8.0.0
+django-extensions==3.2.3
+
+# Environment & Configuration
+python-decouple==3.8
+django-environ==0.11.2
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+factory-boy==3.3.0
+coverage==7.3.2
+faker==20.1.0
+
+# Development Tools
+black==23.11.0
+isort==5.12.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Production
+gunicorn==21.2.0
+whitenoise==6.6.0
